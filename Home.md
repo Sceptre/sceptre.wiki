@@ -4,6 +4,6 @@ This wiki contains documentation and guides aimed at the developers of Sceptre. 
 
 The wiki is split into the following sections:
 
-- A Tour of Sceptre's Source Code
-- Website
-- Coding conventions
+- [[A Tour of Sceptre's Source Code]]
+- [[Website]]
+- [[Coding conventions]]

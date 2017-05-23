@@ -6,4 +6,4 @@ The wiki is split into the following sections:
 
 - [[A Tour of Sceptre's Source Code]]
 - [[Website]]
-- [[Coding Conventions]]
+- [[Code Conventions]]

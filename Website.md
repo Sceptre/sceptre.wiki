@@ -1,5 +1,3 @@
-# Website
-
 **Note: Sceptre's website is in a transitional stage. This documentation refers to the new website.**
 
 Sceptre's website is stored in the directory `website/`. It is written in `Markdown`, and is rendered using [Jekyll](https://jekyllrb.com/). 

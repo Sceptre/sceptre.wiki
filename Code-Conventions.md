@@ -28,7 +28,7 @@ my_func(
 When deprecating features, use the builtin [Warnings](https://docs.python.org/2/library/warnings.html) package. Warnings should take the form:
 
 ```python
-warn(
+warnings.warn(
     "Reason for deprecation, possible alternatives",
     DeprecationWarning,
     stacklevel=2

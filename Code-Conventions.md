@@ -1,5 +1,3 @@
-# Code Conventions
-
 The Sceptre project adheres to the following conventions:
 
 ## Linting

@@ -22,3 +22,24 @@ my_func(
     a, b, c
 )
 ```
+
+## Feature deprecation
+
+When deprecating features, use the builtin [Warnings](https://docs.python.org/2/library/warnings.html) package. Warnings should take the form:
+
+```python
+warn(
+    "Reason for deprecation, possible alternatives",
+    DeprecationWarning,
+    stacklevel=2
+)
+```
+
+The relevant section of documentation should be updated to mention the deprecation:
+
+```html
+<div class="alert alert-warning">
+<strong>Warning</strong>: Feature X has been deprecated, and will be removed in 
+a later version of Sceptre. Possible alternatives include...
+</div>
+```

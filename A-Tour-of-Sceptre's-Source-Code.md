@@ -2,6 +2,8 @@ This tour offers a high-level view of Sceptre's parts and how they fit together.
 
 For a more in-depth look, see our [API specification], or the source code itself.
 
+## Sections
+
 - [[CLI]]
 - [[Config]]
 - [[Connection Manager]]

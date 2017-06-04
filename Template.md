@@ -1,0 +1,1 @@
+Template represents a CloudFormation template, and implements methods for reading in templates and uploading them to S3.

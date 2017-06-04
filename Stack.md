@@ -1,0 +1,1 @@
+The Stack class represents a CloudFormation stack and implements most of the functionality associated with it. Most Stack methods are thin wrappers around an associated Boto3 call. 

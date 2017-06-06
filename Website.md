@@ -25,6 +25,18 @@ To edit the website content, make changes to the relevant Markdown file. Top-lev
 
 Sceptre's website uses [Bootstrap](https://getbootstrap.com) for its `css`. Success, info, warning and danger alerts can be added using Bootstrap [alerts](https://getbootstrap.com/components/#alerts)
 
+### Documenting templating
+
+Jekyll uses a [templating language](https://jekyllrb.com/docs/templates/) internally. The delimiters for this language clash with the delimiters for the Jinja2 templating we use in Sceptre. When documenting Jinja2 functionality, you must wrap any content in `{% raw %}` and `{% endraw %}` tags.
+
+e.g.
+
+```
+{% raw %}
+{{ environment_variable.MY_VAR }}  # jinja templating
+{% endraw %}
+```
+
 ## Deploying changes
 
 Changes to the Sceptre website are automatically deployed by our CI/CD pipeline. Open a pull request, and any changes will be deployed when the PR is merged.

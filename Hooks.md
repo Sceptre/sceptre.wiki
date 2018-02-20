@@ -1,1 +1,0 @@
-Hooks are arbitrary bits of code run before or after a Sceptre command. All hooks should inherit from `sceptre.hooks.Hook`, and should implement a `run(self)` method, which executes the functionality of the hook.

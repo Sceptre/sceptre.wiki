@@ -1,1 +1,0 @@
-The `Config()` class, defined in `sceptre/config.py` represents the configuration read in from `yaml` files.

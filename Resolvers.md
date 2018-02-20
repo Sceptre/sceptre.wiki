@@ -1,1 +1,0 @@
-Resolvers are simple pieces of code which transform a user-supplied value into a different value. All Resolvers should inherit from the `sceptre.resolvers.Resolver` base class and should implement a `resolve()` method, which is passed the user value and should return the resolved value.

@@ -9,9 +9,6 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 ## Not Started 
 
-- [ ] [Detect Cycles Failing with Sibling
-  Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
-
 - [ ] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
 
 - [ ] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
@@ -24,10 +21,15 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
-- [ ] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
-
 - [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
 
+
+## In Progress 
+
+- [ ] [Detect Cycles Failing with Sibling
+  Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
+
+- [ ] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
 
 # Version 2.0.0 
 

@@ -11,13 +11,9 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
 
-- [ ] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
-
 - [ ] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
 
 - [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
-
-- [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
@@ -30,6 +26,10 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
 
 - [ ] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
+
+- [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
+
+- [ ] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
 
 # Version 2.0.0 
 

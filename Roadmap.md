@@ -29,6 +29,8 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
+- [ ] [Improve visibility of integration test results](https://github.com/cloudreach/sceptre/issues/382)
+
 
 ## Complete
 

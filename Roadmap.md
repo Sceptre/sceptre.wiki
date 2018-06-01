@@ -30,7 +30,7 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 - [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
 
-## In Progress 
+## Complete
 
 - [x] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
 

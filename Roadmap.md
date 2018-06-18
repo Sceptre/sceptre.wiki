@@ -13,8 +13,6 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
 
-- [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
-
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
 - [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
@@ -29,12 +27,13 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
-- [ ] [Improve visibility of integration test results](https://github.com/cloudreach/sceptre/issues/382)
-
+- [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
 
 ## Complete
 
 - [x] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
+
+- [x] [Improve visibility of integration test results](https://github.com/cloudreach/sceptre/issues/382)
 
 
 # Version 2.0.0 

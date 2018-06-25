@@ -23,13 +23,13 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 - [ ] [Detect Cycles Failing with Sibling
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
 
-- [ ] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
-
 - [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
 - [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
 
 ## Complete
+
+- [x] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
 
 - [x] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
 

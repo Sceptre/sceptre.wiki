@@ -67,18 +67,14 @@ extensible.
 	- [#246](https://github.com/cloudreach/sceptre/issues/246)
 
 
+- [x] Improved Cross Region/Account Support
+	- [#257](https://github.com/cloudreach/sceptre/issues/257)
+
+
 ## Under Development
 
 - [ ] Rename Environments
 	- [#253](https://github.com/cloudreach/sceptre/issues/253)
-
-
-- [ ] Better Sharing of Config Between Stacks
-    - [#64](https://github.com/cloudreach/sceptre/issues/64)
-
-
-- [ ] Improved Cross Region/Account Support
-	- [#257](https://github.com/cloudreach/sceptre/issues/257)
 
 
 ## Not Started 
@@ -144,3 +140,6 @@ Priority: Add features to assist with configuration and templates.
 
 - [ ] Example Projects Repository
     - [#306](https://github.com/cloudreach/sceptre/issues/306)
+
+- [ ] Better Sharing of Config Between Stacks
+    - [#64](https://github.com/cloudreach/sceptre/issues/64)

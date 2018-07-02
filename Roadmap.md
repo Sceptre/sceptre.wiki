@@ -11,8 +11,6 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
 
-- [ ] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
-
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
 - [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
@@ -26,6 +24,8 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 - [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
 - [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
+
+- [ ] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
 
 ## Complete
 

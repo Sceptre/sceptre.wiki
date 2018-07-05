@@ -82,6 +82,10 @@ extensible.
 	- [#306](https://github.com/cloudreach/sceptre/issues/306)
 
 
+- [ ] Refactor Stack Dependency Handling
+        - [#422](https://github.com/cloudreach/sceptre/issues/422)
+
+
 # Version 2.1.0 
 
 Priority: Better CloudFormation support

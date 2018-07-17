@@ -9,14 +9,14 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 ## Not Started 
 
-- [ ] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
-
-- [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
-
 - [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
 
 
 ## In Progress 
+
+- [ ] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
+
+- [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
 - [ ] [Detect Cycles Failing with Sibling
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
@@ -25,9 +25,10 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
 
-- [ ] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
 
 ## Complete
+
+- [x] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
 
 - [x] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
 
@@ -71,19 +72,19 @@ extensible.
 	- [#257](https://github.com/cloudreach/sceptre/issues/257)
 
 
+- [x] Rename Environments
+	- [#253](https://github.com/cloudreach/sceptre/issues/253)
+
+
 ## Under Development
 
-- [ ] Rename Environments
-	- [#253](https://github.com/cloudreach/sceptre/issues/253)
+- [ ] Refactor Stack Dependency Handling
+	- [#422](https://github.com/cloudreach/sceptre/issues/422)
 
 
 ## Not Started 
 - [ ] Documentation
 	- [#306](https://github.com/cloudreach/sceptre/issues/306)
-
-
-- [ ] Refactor Stack Dependency Handling
-        - [#422](https://github.com/cloudreach/sceptre/issues/422)
 
 
 # Version 2.1.0 

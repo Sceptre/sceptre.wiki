@@ -23,8 +23,6 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
-- [ ] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
-
 
 ## Complete
 
@@ -36,6 +34,7 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [x] [Improve visibility of integration test results](https://github.com/cloudreach/sceptre/issues/382)
 
+- [x] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
 
 # Version 2.0.0 
 

@@ -14,8 +14,6 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 ## In Progress 
 
-- [ ] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
-
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
 - [ ] [Detect Cycles Failing with Sibling
@@ -35,6 +33,9 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 - [x] [Improve visibility of integration test results](https://github.com/cloudreach/sceptre/issues/382)
 
 - [x] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
+
+- [x] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
+
 
 # Version 2.0.0 
 

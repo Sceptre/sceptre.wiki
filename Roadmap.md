@@ -19,8 +19,6 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 - [ ] [Detect Cycles Failing with Sibling
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
 
-- [ ] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
-
 
 ## Complete
 
@@ -36,6 +34,7 @@ Priority: Fix the current remaining bugs in Version 1. No new features.
 
 - [x] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
 
+- [x] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
 # Version 2.0.0 
 

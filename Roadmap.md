@@ -2,13 +2,12 @@
 
 This Wiki outlines the immediate Roadmap for Sceptre. 
 
-# Version 1.4.1
+# Version 1.5.0
 
-Priority: Fix the way stacks are initialized. 
+Priority: Fix the way stacks are initialized, auto create and use changesets. 
 
 
 ## Not Started 
-
 
 
 ## In Progress 
@@ -20,9 +19,12 @@ Priority: Fix the way stacks are initialized.
 - [ ] [Detect Cycles Failing with Sibling
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
 
+
 ## Complete
 
+- [x] [Auto create change sets](https://github.com/cloudreach/sceptre/issues/198)
 
+- [x] [Auto use change set](https://github.com/cloudreach/sceptre/issues/326)
 
 
 # Version 2.0.0 

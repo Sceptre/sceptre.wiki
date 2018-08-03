@@ -2,39 +2,28 @@
 
 This Wiki outlines the immediate Roadmap for Sceptre. 
 
-# Version 1.3.5
+# Version 1.4.1
 
-Priority: Fix the current remaining bugs in Version 1. No new features. 
+Priority: Fix the way stacks are initialized. 
 
 
 ## Not Started 
 
-- [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
 
 
 ## In Progress 
+
+- [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
 
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
 
 - [ ] [Detect Cycles Failing with Sibling
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
 
-
 ## Complete
 
-- [x] [Better Error Messages Non-Leaf Environments](https://github.com/cloudreach/sceptre/issues/249)
 
-- [x] [Non-existent stack reference in stack_output](https://github.com/cloudreach/sceptre/issues/148)
 
-- [x] [Throttle Integration Tests API Requests](https://github.com/cloudreach/sceptre/issues/271)
-
-- [x] [Improve visibility of integration test results](https://github.com/cloudreach/sceptre/issues/382)
-
-- [x] [Dependencies Prefix Requirements](https://github.com/cloudreach/sceptre/issues/187)
-
-- [x] [Explicit Dependencies Not Honoured](https://github.com/cloudreach/sceptre/issues/298)
-
-- [x] [Confusing ChangeSet Error Message](https://github.com/cloudreach/sceptre/issues/160)
 
 # Version 2.0.0 
 

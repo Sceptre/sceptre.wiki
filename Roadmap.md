@@ -12,6 +12,10 @@ Priority: Fix the way stacks are initialized, auto create and use changesets.
 
 ## In Progress 
 
+- [ ] [Add `print-env-config` and `print-stack-config` commands](https://github.com/cloudreach/sceptre/pull/415)
+
+- [ ] [Fix CLI return for update-stack-cs](https://github.com/cloudreach/sceptre/issues/414)
+
 - [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
 
 - [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)

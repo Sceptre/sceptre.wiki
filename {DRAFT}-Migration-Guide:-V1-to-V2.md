@@ -37,9 +37,7 @@ results from each stack. For example,
 ```python
 plan = SceptrePlan(context)
 
-plan.launch()
-
-responses = plan.responses
+responses = plan.launch()
 ```
 
 ### SceptrePlanExecutor

@@ -9,14 +9,7 @@ you can branch and make your changes safely.
 
 ## Templates
 
-The "templates" directory is now specified in SceptreContext and is used
-throughout the code to point Sceptre directly at your templates folder of your
-project.
-
-The default value of the template folder, as in `v1`, is `templates/`. So by
-default Sceptre will look for templates from `templates/`. This means you may
-need to update your Stack files `template_path` value to remove the
-`templates/` prefix from template paths.
+Template paths are now resolved relative to the `templates/` directory by default (see also `SceptreContext` below). This means you may need to update your Stack files' `template_path` value to remove the `templates/` prefix from template paths.
 
 For example, if a current Stack has the template path:
 
@@ -53,6 +46,7 @@ must specify the full relative path.
 For example, if you currently have:
 
 ```yaml
+# in dev/network/stack.yml
 dependencies:
   - vpc
 ```
@@ -60,6 +54,7 @@ dependencies:
 You now must specify:
 
 ```yaml
+# in dev/network/stack.yml
 dependencies:
   - dev/network/vpc.yaml
 ```
@@ -92,19 +87,19 @@ CLI.
 - `estimate-cost` - Estimates the cost of the template.
 - `execute` - Executes a change set.
 - `generate` - Prints the template.
-- `new` - Commands for initialising Sceptre projects.
-- `launch` - Launch a stack or stack_group.
+- `new` - Commands for initialising Sceptre projects and stack groups.
+- `launch` - Launch a stack or stack group.
 - `list` - Commands for listing attributes of stacks.
 - `set-policy` - Sets stack policy.
 - `status` - Print status of stack or stack_group.
 - `update` - Update a stack.
 - `validate` - Validates the template.
 
-You can pass either an individual `Stack` such as:
+You can pass either an individual Stack such as:
 
 `sceptre launch prod/eu/network.yaml`
 
-or you can pass in a `StackGroup` such as:
+or you can pass a Stack Group such as:
 
 `sceptre launch prod/eu`
 

@@ -19,6 +19,34 @@ This now becomes:
 
 `vpc.json`
 
+## Stack Config attributes
+IAM role attribute has been deprecated in favour of profiles, if your config file had the following attribute:
+
+`iam_role: arn:aws:iam::123456789012:role/ExampleRole`
+
+This now becomes:
+
+`profile: my-profile`
+
+Where the AWS config file contains the following:
+```
+[default]
+...
+
+[profile my-profile]
+role_arn = arn:aws:iam::123456789012:role/ExampleRole
+source_profile = default
+```
+
+By default the config file resides under `~/.aws/config` but can be changed via `AWS_PROFILE` environment variable.
+
+More information on AWS config files can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html#aws-config-file)
+
+## Credentials precedence
+1. Environment variable credentials (`AWS_SECRET_ACCESS_KEY`, `AWS_ACCESS_KEY_ID` and `AWS_SESSION_TOKEN`)
+2. Stack profile
+3. Local credentials
+
 ## Dependencies
 
 Within Stacks you can define `dependencies`. In `v1` you could specify these

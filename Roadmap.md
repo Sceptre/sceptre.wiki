@@ -70,13 +70,11 @@ extensible.
 	- [#253](https://github.com/cloudreach/sceptre/issues/253)
 
 
-## Under Development
-
-- [ ] Refactor Stack Dependency Handling
+- [x] Refactor Stack Dependency Handling
 	- [#422](https://github.com/cloudreach/sceptre/issues/422)
 
-
-## Not Started 
+## Under Development
+ 
 - [ ] Documentation
 	- [#306](https://github.com/cloudreach/sceptre/issues/306)
 

@@ -87,6 +87,25 @@ dependencies:
   - dev/network/vpc.yaml
 ```
 
+## StackGroup Config
+
+In version 1 the `Environment` (now `StackGroup`) config was accessible as a parameter on `Stack` via `environment_config`. In version 2 we have completely removed `Environment` from the project. Now the attributes from `config.yaml` are accessible directly on the `Stack`. For example, the following attributes can be contained in `StackGroup` config (`config.yaml`):
+
+- project_code (required)
+- region (required)
+- profile (optional)
+- template_bucket_name (optional)
+- template_key_prefix (optional)
+- require_version (optional) 
+
+Can now be accessed by:
+
+`stack.region`, `stack.project_code`, `stack.profile` etc.
+
+>Note: `iam_role` that was previously accessible from `environment_config` is now depreciated and removed from the project. 
+
+
+
 # CLI
 
 The major changes that you are likely to encounter in `v2` are the changes to the

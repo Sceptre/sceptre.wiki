@@ -27,36 +27,7 @@ This now becomes:
 
 We have renamed `stack_tags` attribute to `tags`. You will need to rename `stack_tags` to `tags` in your Stack config. 
 
-
-## Stack Config attributes
-IAM role attribute has been deprecated in favour of profiles, if your config file had the following attribute:
-
-`iam_role: arn:aws:iam::123456789012:role/ExampleRole`
-
-This now becomes:
-
-`profile: my-profile`
-
-Where the AWS config file contains the following:
-```
-[default]
-...
-
-[profile my-profile]
-role_arn = arn:aws:iam::123456789012:role/ExampleRole
-source_profile = default
-```
-
-By default the config file resides under `~/.aws/config` but can be changed via `AWS_PROFILE` environment variable.
-
-More information on AWS config files can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html#aws-config-file)
-
-## Credentials precedence
-1. Environment variable credentials (`AWS_SECRET_ACCESS_KEY`, `AWS_ACCESS_KEY_ID` and `AWS_SESSION_TOKEN`)
-2. Stack profile
-3. Local credentials
-
-## Dependencies
+### dependencies
 
 Within Stacks you can define `dependencies`. In `v1` you could specify these
 dependencies without a `.yaml` extension. This is no longer the case in `v2` and
@@ -95,6 +66,47 @@ You now must specify:
 dependencies:
   - dev/network/vpc.yaml
 ```
+
+### !stack_output
+
+You will now need to specify `.yaml` at the end of the stack that you wish to get the output from. For example, in version one you specify a stack_output resolver as:
+
+`!stack_output infrastructure::VpcId`
+
+in version 2 this becomes:
+
+`!stack_output infrastructure.yaml::VpcId`
+
+
+## Stack Config attributes
+IAM role attribute has been deprecated in favour of profiles, if your config file had the following attribute:
+
+`iam_role: arn:aws:iam::123456789012:role/ExampleRole`
+
+This now becomes:
+
+`profile: my-profile`
+
+Where the AWS config file contains the following:
+```
+[default]
+...
+
+[profile my-profile]
+role_arn = arn:aws:iam::123456789012:role/ExampleRole
+source_profile = default
+```
+
+By default the config file resides under `~/.aws/config` but can be changed via `AWS_PROFILE` environment variable.
+
+More information on AWS config files can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html#aws-config-file)
+
+## Credentials precedence
+1. Environment variable credentials (`AWS_SECRET_ACCESS_KEY`, `AWS_ACCESS_KEY_ID` and `AWS_SESSION_TOKEN`)
+2. Stack profile
+3. Local credentials
+
+
 
 ## StackGroup Config
 

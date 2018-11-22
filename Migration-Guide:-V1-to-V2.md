@@ -9,6 +9,9 @@ you can branch and make your changes safely.
 
 ## Templates
 
+
+### template_path
+
 Template paths are now resolved relative to the `templates/` directory by default (see also `SceptreContext` below). This means you may need to update your Stack files' `template_path` value to remove the `templates/` prefix from template paths.
 
 For example, if a current Stack has the template path:
@@ -18,6 +21,12 @@ For example, if a current Stack has the template path:
 This now becomes:
 
 `vpc.json`
+
+
+### tags
+
+We have renamed `stack_tags` attribute to `tags`. You will need to rename `stack_tags` to `tags` in your Stack config. 
+
 
 ## Stack Config attributes
 IAM role attribute has been deprecated in favour of profiles, if your config file had the following attribute:

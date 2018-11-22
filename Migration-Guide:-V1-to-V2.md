@@ -7,7 +7,7 @@ you can branch and make your changes safely.
 
 # Project Files
 
-## Templates
+## Stack Config
 
 
 ### template_path
@@ -78,7 +78,8 @@ in version 2 this becomes:
 `!stack_output infrastructure.yaml::VpcId`
 
 
-## Stack Config attributes
+### iam_role / profile 
+
 IAM role attribute has been deprecated in favour of profiles, if your config file had the following attribute:
 
 `iam_role: arn:aws:iam::123456789012:role/ExampleRole`
@@ -107,7 +108,6 @@ More information on AWS config files can be found [here](https://boto3.amazonaws
 3. Local credentials
 
 
-
 ## StackGroup Config
 
 In version 1 the `Environment` (now `StackGroup`) config was accessible as a parameter on `Stack` via `environment_config`. In version 2 we have completely removed `Environment` from the project. Now the attributes from `config.yaml` are accessible directly on the `Stack`. For example, the following attributes can be contained in `StackGroup` config (`config.yaml`):
@@ -124,7 +124,6 @@ Can now be accessed by:
 `stack.region`, `stack.project_code`, `stack.profile` etc.
 
 >Note: `iam_role` that was previously accessible from `environment_config` is now depreciated and removed from the project. 
-
 
 
 # CLI

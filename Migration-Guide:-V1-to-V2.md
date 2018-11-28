@@ -137,14 +137,15 @@ CLI.
 
 ## Options:
 
-- `--version` - Show the version and exit.
-- `--debug` - Turn on debug logging.
-- `--dir` - TEXT - Specify sceptre directory.
-- `--output` - [yaml|json] - The formatting style for command output.
-- `--no-colour` - Turn off output colouring.
-- `--var` - TEXT - A variable to template into config files.
-- `--var-file` - FILENAME - A YAML file of variables to template into config files.
-- `--help` - Show this message and exit.
+- `--version`                - Show the version and exit.
+- `--debug`                  - Turn on debug logging.
+- `--dir`                    - TEXT - Specify sceptre directory.
+- `--output`                 - [yaml|json]- The formatting style for command output.
+- `--no-colour`              - Turn off output colouring.
+- `--var`                    - TEXT - A variable to template into config files.
+- `--var-file`               - FILENAME - A YAML file of variables to template into config files.
+- `--ignore-dependencies`    - Ignore dependencies when executing command.
+- `--help`                   - Show this message and exit.
 
 ## Commands:
 
@@ -169,6 +170,12 @@ You can pass either an individual Stack such as:
 or you can pass a Stack Group such as:
 
 `sceptre launch prod/eu`
+
+
+## --ignore-dependencies
+
+By default Sceptre 2.0 will attempt to resolve all dependencies when executing a command against a Stack. If you want to execute a command against a single Stack or Stack Group, without fully resolving dependencies you should use `--ignore-dependencies` flag. The `--ignore-dependencies` will prevent Sceptre from following implicit or explicit dependencies. This is especially useful if you want to use Change Sets in the same way you are used to in version 1. 
+
 
 # Concepts and Terminology
 

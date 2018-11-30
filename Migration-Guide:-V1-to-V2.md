@@ -110,7 +110,7 @@ More information on AWS config files can be found [here](https://boto3.amazonaws
 
 ## StackGroup Config
 
-In version 1 the `Environment` (now `StackGroup`) config was accessible as a parameter on `Stack` via `environment_config`. In version 2 we have completely removed `Environment` from the project. Now the attributes from `config.yaml` are accessible directly on the `Stack`. For example, the following attributes can be contained in `StackGroup` config (`config.yaml`):
+In version 1 the `Environment` (now `StackGroup`) config was accessible as a parameter on `Stack` via `environment_config`. In version 2 we have completely removed `Environment` from the project. Now supported attributes from `config.yaml` are accessible directly on the `Stack`. For example, the following attributes can be contained in `StackGroup` config (`config.yaml`):
 
 - project_code (required)
 - region (required)
@@ -124,6 +124,30 @@ Can now be accessed by:
 `stack.region`, `stack.project_code`, `stack.profile` etc.
 
 >Note: `iam_role` that was previously accessible from `environment_config` is now depreciated and removed from the project. 
+
+The non-supported stack_group_config keys (any not listed above) can be accessed by using `stack_group_config.<config_key>`. This is equivalent to `environment_config` in v1. For example, if you the following `config.yaml`
+
+```yaml
+region: "eu-west-2"
+project_code: "my-project"
+lambda_project_key: "my-lambda-project-key"
+```
+
+In version 2 you would access these in a Template like:
+
+```
+{{ region }}
+{{ project_code }}
+{{ stack_config.lambda_project_key }}
+```
+
+And through the Sceptre Python API as:
+
+```python
+stack.region
+stack.project_code
+stack.stack_group_config.lambda_project_key
+```
 
 
 # CLI
@@ -244,7 +268,7 @@ data held on the `Stack` when calling AWS. StackActions is used by the
 
 An `Environment` is now referred to as a `StackGroup`. You can still structure
 your project as you have in `v1` but under the hood Sceptre doesn't actually
-create or store a `StackGroup` but it still respects cascading config etc.
+create or store a `StackGroup` object but it still respects cascading config etc.
 
 ### Stack
 

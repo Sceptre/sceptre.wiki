@@ -150,6 +150,12 @@ stack.stack_group_config.lambda_project_key
 ```
 
 
+# Project Structure
+
+In version 1 a work around to having cross-Environment dependencies was to have empty Stack files at the root of the Environment/StackGroup. With our improved handling of dependencies you no longer need these empty files. Further more having these empty files will result in Sceptre throwing an error as it will not find the required keys.
+
+
+
 # CLI
 
 The major changes that you are likely to encounter in `v2` are the changes to the

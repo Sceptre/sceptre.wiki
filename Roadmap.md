@@ -12,14 +12,6 @@ Priority: Fix the way stacks are initialized, auto create and use changesets.
 
 ## In Progress 
 
-- [ ] [Add `print-env-config` and `print-stack-config` commands](https://github.com/cloudreach/sceptre/pull/415)
-
-- [ ] [Fix CLI return for update-stack-cs](https://github.com/cloudreach/sceptre/issues/414)
-
-- [ ] [Wait for Stacks to be Created When Resolving](https://github.com/cloudreach/sceptre/issues/38)
-
-- [ ] [Cannot launch-env With Config as Top Level](https://github.com/cloudreach/sceptre/issues/159)
-
 - [ ] [Detect Cycles Failing with Sibling
   Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
 
@@ -30,53 +22,17 @@ Priority: Fix the way stacks are initialized, auto create and use changesets.
 
 - [x] [Auto use change set](https://github.com/cloudreach/sceptre/issues/326)
 
+- [x] [Add `print-env-config` and `print-stack-config` commands](https://github.com/cloudreach/sceptre/pull/415)
 
-# Version 2.0.0 
+- [x] [Fix CLI return for update-stack-cs](https://github.com/cloudreach/sceptre/issues/414)
 
-Priority: Make the required breaking changes to CLI and API to make Sceptre more usable and
-extensible. 
+
+# Version 2.0.1
+
+Priority: Address any initial fixes relating to feedback from v2.0.0 release.
 
 
 ## Done 
-
-- [x] Improved CLI
-
-    - [#60](https://github.com/cloudreach/sceptre/issues/60)
-	- [#241](https://github.com/cloudreach/sceptre/issues/241)
-	- [#76](https://github.com/cloudreach/sceptre/issues/76)
-
-
-- [x] Improved Python API
-	- [#62](https://github.com/cloudreach/sceptre/issues/62)
-
-
-- [x] Intestate Stack objects directly
-	- [#5](https://github.com/cloudreach/sceptre/issues/5)
-
-
-- [x] ConfigReader Class
-	- [#259](https://github.com/cloudreach/sceptre/issues/259)
-
-
-- [x] Reusable Hooks and Resolvers
-	- [#246](https://github.com/cloudreach/sceptre/issues/246)
-
-
-- [x] Improved Cross Region/Account Support
-	- [#257](https://github.com/cloudreach/sceptre/issues/257)
-
-
-- [x] Rename Environments
-	- [#253](https://github.com/cloudreach/sceptre/issues/253)
-
-
-- [x] Refactor Stack Dependency Handling
-	- [#422](https://github.com/cloudreach/sceptre/issues/422)
-
-## Under Development
- 
-- [ ] Documentation
-	- [#306](https://github.com/cloudreach/sceptre/issues/306)
 
 
 # Version 2.1.0 
@@ -103,7 +59,7 @@ Priority: Better CloudFormation support
 	- [#324](https://github.com/cloudreach/sceptre/issues/324)
 
 
-  - [ ] Detection Drift
+  - [ ] Drift Detection
     - [#275](https://github.com/cloudreach/sceptre/issues/275)
 
 
@@ -137,6 +93,7 @@ Priority: Add features to assist with configuration and templates.
 
 - [ ] Example Projects Repository
     - [#306](https://github.com/cloudreach/sceptre/issues/306)
+
 
 - [ ] Better Sharing of Config Between Stacks
     - [#64](https://github.com/cloudreach/sceptre/issues/64)

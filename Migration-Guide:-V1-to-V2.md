@@ -149,6 +149,54 @@ stack.project_code
 stack.stack_group_config.lambda_project_key
 ```
 
+# Custom Hooks and Resolvers
+
+Any custom Hooks and Resolvers will need to be made into a simple pip installable module by including a `setup.py` 
+in the directory for the hook or resolver. For example, 
+
+setup.py
+
+```python 
+from setuptools import setup
+
+setup(
+    name='custom_hook',
+    py_modules=['<custom_hook_name>'],
+    entry_points={
+        'sceptre.hooks': [
+            'custom_hook = custom_hook:CustomHook',
+        ],
+    }
+)
+```
+
+Custom Hook
+```python
+from sceptre.hooks import Hook
+
+
+class CustomHook(Hook):
+
+    def __init__(self, *args, **kwargs):
+        super(CustomHook, self).__init__(*args, **kwargs)
+
+    def run(self):
+        """
+        run is the method called by Sceptre. It should carry out the work
+        intended by this hook.
+
+        self.argument is available from the base class and contains the
+        argument defined in the Sceptre config file (see below)
+
+        The following attributes may be available from the base class:
+        self.stack_config  (A dict of data from <stack_name>.yaml)
+        self.stack.stack_group_config  (A dict of data from config.yaml)
+        self.connection_manager (A connection_manager)
+        """
+        print(self.argument)
+```
+
+Then install using `python setup.py install` or `pip install .` commands.
 
 # Project Structure
 

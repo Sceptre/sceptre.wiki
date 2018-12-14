@@ -7,15 +7,6 @@ This Wiki outlines the immediate Roadmap for Sceptre.
 Priority: Fix the way stacks are initialized, auto create and use changesets. 
 
 
-## Not Started 
-
-
-## In Progress 
-
-- [ ] [Detect Cycles Failing with Sibling
-  Sub-Environments](https://github.com/cloudreach/sceptre/issues/302)
-
-
 ## Complete
 
 - [x] [Auto create change sets](https://github.com/cloudreach/sceptre/issues/198)

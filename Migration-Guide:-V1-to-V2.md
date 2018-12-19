@@ -5,6 +5,13 @@ several backward incompatible changes so you will need to change your sceptre
 project slightly. We recommend using source control for your project so that
 you can branch and make your changes safely.
 
+
+# Project Loading Behaviour
+
+An important difference that exists between `v1` and `v2` is how a Sceptre project is loaded. In `v1` Stacks were loaded "on-the-fly" and only Stacks that were related to a given `environment` were loaded. In `v2`, in order to fully understand dependencies, the entire Sceptre project is loaded "up front" regardless of what the command is.
+
+This change in project loading behaviour does mean that all Stacks in a project must be valid `v2` Stacks before you can launch a command. Whilst upgrading please keep this in mind. On the plus side, once this is done, we can offer _strictly_ correct dependencies and ensure that all Stacks are valid before launching, rather than finding out at run time. 
+
 # Project Files
 
 ## Stack Config

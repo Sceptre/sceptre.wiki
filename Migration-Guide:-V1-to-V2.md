@@ -149,6 +149,26 @@ stack.project_code
 stack.stack_group_config.lambda_project_key
 ```
 
+# Templates
+
+In `v1` you were able to reference `environment_path` as part of a template value. For example, if you executed the command `sceptre launch-env eu-west-2/dev` you could reference a part of this is the template as:
+
+```yaml 
+# v1
+...
+region: {environment_path.0} . # returns 'region: eu-west-2'
+...
+```
+
+In `v2` `environment_path` is now referenced as `command_path`. Following the example above, the cli command would need to be `sceptre launch eu-west-2/dev` and your template now needs to be:
+
+```yaml 
+# v2
+...
+region: {command_path.0} . # returns 'region: eu-west-2'
+...
+```
+
 # Custom Hooks and Resolvers
 
 Any custom Hooks and Resolvers will need to be made into a simple pip installable module by including a `setup.py` 

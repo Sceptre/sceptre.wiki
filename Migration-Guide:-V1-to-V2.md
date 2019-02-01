@@ -30,9 +30,9 @@ This now becomes:
 `vpc.json`
 
 
-### tags
+### stack_tags
 
-We have renamed `stack_tags` attribute to `tags`. You will need to rename `stack_tags` to `tags` in your Stack config. 
+`stack_tag` remain the same in v2. 
 
 ### dependencies
 

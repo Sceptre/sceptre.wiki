@@ -140,7 +140,7 @@ project_code: "my-project"
 lambda_project_key: "my-lambda-project-key"
 ```
 
-In version 2 you would access these in a Template like:
+In version 2 you would access these in a Stack config like:
 
 ```
 {{ region }}

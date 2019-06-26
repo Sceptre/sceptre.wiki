@@ -84,6 +84,15 @@ in version 2 this becomes:
 
 `!stack_output infrastructure.yaml::VpcId`
 
+If you stack is in a `stack_group` such as:
+
+`prod/eu/infrastructure.yaml`
+
+You will need to specify the path to that output stack e.g.
+
+`!stack_output prod/eu/infrastructure.yaml::VpcId`
+
+It is important to check that your `!stack_output` resolvers contain the proper path from `config` to the output of the stack you want. Sceptre v2 will not infer the stack based on the filename alone.
 
 ### iam_role / profile 
 

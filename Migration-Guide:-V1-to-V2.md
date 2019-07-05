@@ -154,7 +154,7 @@ In version 2 you would access these in a Stack config like:
 ```
 {{ region }}
 {{ project_code }}
-{{ stack_config.lambda_project_key }}
+{{ stack_group_config.lambda_project_key }}
 ```
 
 And through the Sceptre Python API as:
